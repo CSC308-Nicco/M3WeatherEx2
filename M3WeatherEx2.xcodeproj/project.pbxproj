@@ -9,6 +9,7 @@
 /* Begin PBXFileReference section */
 		451248022F34F96700ED543B /* M3WeatherEx2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = M3WeatherEx2.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4512481A2F35015B00ED543B /* MyPlayground.playground */ = {isa = PBXFileReference; lastKnownFileType = file.playground; name = MyPlayground.playground; path = ../MyPlayground.playground; sourceTree = SOURCE_ROOT; xcLanguageSpecificationIdentifier = xcode.lang.swift; };
+		455D37D42F69A58E00A90D99 /* MyPlayground.playground */ = {isa = PBXFileReference; lastKnownFileType = file.playground; path = MyPlayground.playground; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.swift; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -46,6 +47,7 @@
 		451247F92F34F96700ED543B = {
 			isa = PBXGroup;
 			children = (
+				455D37D42F69A58E00A90D99 /* MyPlayground.playground */,
 				4512481A2F35015B00ED543B /* MyPlayground.playground */,
 				451248042F34F96700ED543B /* M3WeatherEx2 */,
 				451248032F34F96700ED543B /* Products */,
